@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classic &amp; Modern Cars — Accessible Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body onload="addTabFocus()">
+
+  <main>
+    <h1>Automotive Showcase — Accessible Photo Gallery</h1>
+
+    <div id="image" aria-live="polite">
+      Hover over or focus on a car below to display it here.
+    </div>
+
+    <div class="gallery-grid">
+      <img class="preview"
+           alt="Silver Porsche 911 sports coupe parked on a coastal road"
+           src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           alt="Vintage red Ford Mustang muscle car on an open desert highway"
+           src="https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           alt="Matte dark gray Mercedes-AMG coupe under evening city lights"
+           src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           alt="White Audi R8 supercar angled on a mountain pass"
+           src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           alt="Classic air-cooled Volkswagen Beetle parked near palm trees"
+           src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           alt="Blue BMW M4 performance sedan on a winding forest road"
+           src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+    </div>
+  </main>
+
+</body>
+</html>
